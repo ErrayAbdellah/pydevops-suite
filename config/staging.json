@@ -1,0 +1,5 @@
+{
+    "log_level": "INFO",
+    "log_file": "pydevops_staging.log",
+    "app_name": "PyDevOps Suite (Staging)"
+}

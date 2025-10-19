@@ -1,0 +1,5 @@
+{
+    "log_level": "DEBUG",
+    "log_file": "pydevops_dev.log",
+    "app_name": "PyDevOps Suite (Dev)"
+}

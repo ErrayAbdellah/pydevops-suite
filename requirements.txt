@@ -1,0 +1,7 @@
+psutil
+pytest
+pytest-mock
+pytest-cov
+fastapi
+uvicorn[standard]
+pydantic

@@ -1,0 +1,5 @@
+{
+    "log_level": "WARNING",
+    "log_file": "pydevops_prod.log",
+    "app_name": "PyDevOps Suite (Prod)"
+}
